@@ -1,0 +1,17 @@
+# Runtime data — never commit these
+uploads/
+vectordb/
+server.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
